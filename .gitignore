@@ -1,0 +1,9 @@
+# Banco de Dados SQLite (gerado via script load_data.py)
+*.db
+*.sqlite
+
+# Sistema e Pastas Temporárias
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
